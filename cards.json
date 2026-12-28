@@ -1,5 +1,22 @@
 [
   {
+    "uid": "5133b595-081e-4bd6-b316-bd3422dc18c5",
+    "scryfall_id": "86318db6-0d57-4cab-8a53-14ce519c1b1d",
+    "name": "Preordain",
+    "set": "pf26",
+    "set_name": "MagicFest 2026",
+    "set_type": "promo",
+    "collector_number": "7",
+    "cardmarket_id": 922973,
+    "lang": "en",
+    "finish": "foil",
+    "condition": "EX",
+    "interest": 4,
+    "quantity": 1,
+    "notes": "",
+    "added": "2026-12-28"
+  },
+  {
     "uid": "51dbcc99-6db4-4130-9366-1eb1349a2482",
     "scryfall_id": "7e689df7-b85d-4346-bee8-5e978b5cbbbc",
     "name": "Goblin Sharpshooter",
